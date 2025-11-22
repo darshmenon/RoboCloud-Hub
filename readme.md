@@ -1,13 +1,3 @@
-Here is your **fixed and full README**, rewritten cleanly, including:
-
-* **Hosted demo link:** [https://robocloud-dashboard.vercel.app/](https://robocloud-dashboard.vercel.app/)
-* **Screenshot section with placeholder** *(You will need to move the image into the repo and reference it — I’ll explain below)*
-
----
-
-## ✅ **Fixed & Improved README (Copy-Paste Ready)**
-
-````markdown
 # RoboCloud Hub
 
 RoboCloud Hub is a scalable cloud-based robotics dashboard designed for real-time control, kinematics computation, sensor monitoring, and robotic project management. It enables advanced robotic experimentation through an interactive and intuitive web platform — usable from any device without hardware dependency.
@@ -19,7 +9,7 @@ RoboCloud Hub is a scalable cloud-based robotics dashboard designed for real-tim
 ## 🚀 Overview
 
 RoboCloud Hub is a modern cloud robotics control system integrating forward kinematics calculation, multi-motor actuation, project configuration storage, and real-time sensor visualization. It is designed for students, researchers, and engineers building robotic control interfaces in the browser.
-
+a
 ---
 
 ## 📸 Dashboard Screenshot
